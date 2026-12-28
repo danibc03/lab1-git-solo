@@ -1,0 +1,6 @@
+# directories
+node_modules/
+
+# files with a given extension
+*.env
+*.log
