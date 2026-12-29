@@ -1,4 +1,4 @@
-# Lab 1 Git Updated
+# Project Beta
 Individual Git practice.
 Second line in README.
 Third line in README.
