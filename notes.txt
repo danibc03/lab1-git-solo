@@ -5,3 +5,4 @@ Extra line.
 Another note.
 Note from main branch.
 Synced line.
+Local parallel note.
